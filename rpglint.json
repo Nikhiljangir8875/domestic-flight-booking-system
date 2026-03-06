@@ -1,0 +1,26 @@
+{
+  "editor.rulers": [
+    6,
+    17,
+    19,
+    35,
+    42,
+    45
+  ],
+  "indent": 2,
+  "PrototypeCheck": true,
+  "NoOCCURS": true,
+  "NoSELECTAll": true,
+  "UppercaseConstants": true,
+  "IncorrectVariableCase": true,
+  "NoSQLJoins": true,
+  "PrettyComments": true,
+  "NoGlobalSubroutines": true,
+  "NoExternalTo": [
+    "QCMD",
+    "QP2TERM",
+    "QSH",
+    "SYSTEM",
+    "QCMDEXC"
+  ]
+}

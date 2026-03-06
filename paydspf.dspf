@@ -1,0 +1,13 @@
+     A                                      DSPSIZ(24 80 *DS3)
+     A                                      INDARA
+     A          R PAY                       OVERLAY
+     A                                      CF03(03) CF12(12)
+     A                                  1  2' Generate Ticket'
+     A                                  4  2'Booking Id  :'
+     A            BKID           5A  B  4 16
+     A                                  5  2'Passenger Id:'
+     A            PSGID          5A  B  5 16
+     A                                  6  2'Seat No     :'
+     A            SEATNO         3A  B  6 16
+     A                                  8  2'Press Enter to Generate Ticket'
+     A                                 22  2'F3=Exit  F12=Back'\

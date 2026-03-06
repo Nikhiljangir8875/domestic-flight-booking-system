@@ -1,0 +1,12 @@
+     A                                      DSPSIZ(24 80 *DS3)
+     A                                      INDARA
+     A          R SRCH                      OVERLAY
+     A                                      CF03(03) CF12(12)
+     A                                  1  2' Flight Search'
+     A                                  4  2'Origin      :'
+     A            ORIGIN        20A  B  4 16
+     A                                  5  2'Destination :'
+     A            DEST          20A  B  5 16
+     A                                  7  2' Press Enter to Search'
+     A                                 22  2'F3=Exit  F12=Back'
+

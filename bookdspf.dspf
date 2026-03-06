@@ -1,0 +1,14 @@
+     A                                      DSPSIZ(24 80 *DS3)
+     A                                      INDARA
+     A          R BOOK                      OVERLAY
+     A                                      CF03(03) CF12(12)
+     A                                  1  2' Create Booking'
+     A                                  4  2'User Id  :'
+     A            USRID          5A  B  4 16
+     A                                  5  2'Flight Id :'
+     A            FLTID          5A  B  5 16
+     A                                  6  2'Dpt Date (YYYY/MM/DD):'
+     A            DEPDATE       10A  B  6 28
+     A                                  8  2'Press Enter to Create Booking'
+     A                                 22  2'F3=Exit  F12=Back'
+

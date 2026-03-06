@@ -1,0 +1,12 @@
+     A                                      DSPSIZ(24 80 *DS3)
+     A                                      INDARA
+     A          R MENU                      OVERLAY
+     A                                      CF03(03) CF12(12)
+     A                                  1  2' Domestic Flight Booking System'
+     A                                  3  2'-------------- Menu --------------'
+     A                                  5  2'1. Search Flights'
+     A                                  6  2'2. Create Booking'
+     A                                  7  2'3. Generate Ticket'
+     A                                  9  2'Enter Choice:'
+     A            CHOICE         2A  B  9 16
+     A                                 22  2'F3=Exit  F12=Logout'
